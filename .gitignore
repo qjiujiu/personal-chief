@@ -1,0 +1,43 @@
+# Python 编译产物
+__pycache__/
+*.py[oc]
+*.so
+
+# 构建产物
+build/
+dist/
+wheels/
+*.egg-info
+*.egg
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 环境变量（含 API Key）
+.env
+.env.local
+.env.production
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook 临时文件
+.ipynb_checkpoints/
+
+# LangGraph CLI 运行时数据
+.langgraph_api/
+
+# SQLite 数据库
+*.db
+*.db-shm
+*.db-wal
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
